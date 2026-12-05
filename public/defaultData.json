@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "11/27/2026, 10:06:09 PM",
+  "exportDate": "12/5/2026, 11:55:18 PM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -6320,7 +6320,7 @@
       ],
       "cycles": {
         "main": {
-          "stream_count": 98,
+          "stream_count": 104,
           "timestamps": [
             {
               "date": 1774375141000,
@@ -6997,22 +6997,64 @@
             {
               "date": 1795357629000,
               "videoId": "eJbNYXik0o0",
-              "duration": 3407,
+              "duration": 3404,
               "startTime": 1795357629000,
               "endTime": 1795361037000
             },
             {
               "date": 1795364339000,
               "videoId": "F81L3tWbExE",
-              "duration": 6966,
+              "duration": 6963,
               "startTime": 1795364339000,
               "endTime": 1795371306000
+            },
+            {
+              "date": 1795959709000,
+              "videoId": "IM_lhuJ3MOA",
+              "duration": 5859,
+              "startTime": 1795959709000,
+              "endTime": 1795965571000
+            },
+            {
+              "date": 1796035343000,
+              "videoId": "9mPlPEs2yOY",
+              "duration": 7715,
+              "startTime": 1796035343000,
+              "endTime": 1796043062000
+            },
+            {
+              "date": 1796308705000,
+              "videoId": "9-oULgQIqIo",
+              "duration": 2941,
+              "startTime": 1796308705000,
+              "endTime": 1796311657000
+            },
+            {
+              "date": 1796317856000,
+              "videoId": "oni_noY15Lg",
+              "duration": 3483,
+              "startTime": 1796317856000,
+              "endTime": 1796321342000
+            },
+            {
+              "date": 1796472621000,
+              "videoId": "4rW5DWYdmXc",
+              "duration": 11552,
+              "startTime": 1796472621000,
+              "endTime": 1796484173000
+            },
+            {
+              "date": 1796489366000,
+              "videoId": "dNb8RM-daVI",
+              "duration": 3753,
+              "startTime": 1796489366000,
+              "endTime": 1796493119000
             }
           ],
           "isMain": false,
           "youtubePlaylist": "PLLzuld5NPO9DIfpiKjxOYNxTfsq1l0Ewt",
           "displayName": "First Playthrough",
-          "label": "Ongoing"
+          "label": "Completed"
         }
       },
       "details": {

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/5/2026, 11:55:18 PM",
+  "exportDate": "12/5/2026, 11:57:29 PM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -589,7 +589,7 @@
           "isMain": false,
           "youtubePlaylist": "PLLzuld5NPO9DbzbeEQM1TjRwbX1NmCXNe",
           "displayName": "Convergence Mod 3.0",
-          "label": "Ongoing"
+          "label": "Abandoned"
         }
       },
       "details": {
@@ -5122,7 +5122,7 @@
           "isMain": true,
           "youtubePlaylist": "PLaE8JeLH4RaU",
           "displayName": "First Playthrough",
-          "label": "Ongoing"
+          "label": "Abandoned"
         },
         "demo": {
           "stream_count": 1,

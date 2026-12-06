@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/5/2026, 11:57:29 PM",
+  "exportDate": "12/7/2026, 1:13:20 AM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -305,6 +305,56 @@
         "tags": "Singleplayer, Steam Achievements, Multiplayer, Atmospheric, Great Soundtrack, RPG, Co-op, Story Rich, Open World, cooperative, Third Person, Exploration, Difficult, Action RPG, Dark, Character Customization, Replay Value, Dark Fantasy, Mature, Lore-Rich"
       },
       "cover_image": "https://media.rawg.io/media/games/29c/29c6c21cc0c78cff6f45d23631cc82f4.jpg"
+    },
+    "605544": {
+      "game_name": "Bloodborne: The Old Hunters",
+      "release_year": "2015",
+      "cover_image": "https://media.rawg.io/media/screenshots/dd6/dd6fb2d87f1ce30f1cbe13a99564e8cd.jpg",
+      "thumbnail_urls": [
+        "https://media.rawg.io/media/screenshots/b12/b12d5ee289786656e6feb065a78dd8d1.jpeg",
+        "https://media.rawg.io/media/screenshots/036/036f1365aadd25ec2f9b86caad1abb37.jpeg",
+        "https://media.rawg.io/media/screenshots/5d3/5d345133f758679544245e9e5cb4d40b.jpg",
+        "https://media.rawg.io/media/screenshots/6dc/6dc82ca883a8eed181ac97fc89c4f020.jpeg",
+        "https://media.rawg.io/media/screenshots/ac5/ac564521ecf8dabf6efbfe76ae5d32ee.jpeg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglpn8f33d35daBJYrK7wo7S4vPGn0Dwjk4s9z1c75z3jWVzuG7KPfNJE&s=10",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLdAj8A8U1ahT9z4k-1eW9YMiUH5lzS3FYk7YjGDT2LeZndKlYmAKp99I4&s=10",
+        "https://images.alphacoders.com/534/534920.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMwC4XpqoW-lJ2oCvNNo9VLkFU7clkYlVYtMcYvrKvoLywXN9Ga2ezBz4&s=10"
+      ],
+      "cycles": {
+        "main": {
+          "stream_count": 2,
+          "timestamps": [
+            {
+              "date": 1796560859000,
+              "videoId": "BVgkzNdE1GI",
+              "duration": 2227,
+              "startTime": 1796560859000,
+              "endTime": 1796563087000
+            },
+            {
+              "date": 1796579030000,
+              "videoId": "cyXTEoTc2Z4",
+              "duration": 5111,
+              "startTime": 1796579030000,
+              "endTime": 1796584141000
+            }
+          ],
+          "isMain": true,
+          "youtubePlaylist": "PLPQoaaHpC9rE",
+          "displayName": "First Playthrough",
+          "label": "Ongoing"
+        }
+      },
+      "details": {
+        "developer": "FromSoftware",
+        "publisher": "Sony Interactive Entertainment",
+        "releaseDate": "2015-11-24",
+        "genres": "Action, RPG",
+        "tags": "Souls-like",
+        "steamUrl": "",
+        "notOnSteam": true
+      }
     },
     "1030300": {
       "game_name": "Hollow Knight: Silksong",
@@ -9506,7 +9556,7 @@
     "titleYOffset": 10,
     "titleSpacing": 29,
     "strokeWidth": 16,
-    "splitTitle": true,
+    "splitTitle": false,
     "streamCountSize": 93,
     "cycleSize": 52,
     "bottomSpacing": 70,

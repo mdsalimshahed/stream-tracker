@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/7/2026, 1:13:20 AM",
+  "exportDate": "12/8/2026, 12:16:16 AM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -319,25 +319,41 @@
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSglpn8f33d35daBJYrK7wo7S4vPGn0Dwjk4s9z1c75z3jWVzuG7KPfNJE&s=10",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLdAj8A8U1ahT9z4k-1eW9YMiUH5lzS3FYk7YjGDT2LeZndKlYmAKp99I4&s=10",
         "https://images.alphacoders.com/534/534920.jpg",
-        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMwC4XpqoW-lJ2oCvNNo9VLkFU7clkYlVYtMcYvrKvoLywXN9Ga2ezBz4&s=10"
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMwC4XpqoW-lJ2oCvNNo9VLkFU7clkYlVYtMcYvrKvoLywXN9Ga2ezBz4&s=10",
+        "https://static.wikia.nocookie.net/bloodborne/images/6/64/Image_bloodborne-Priest_Gascoigne.jpg/revision/latest/scale-to-width-down/1200?cb=20141206130644",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAjZJC9CU1n60bOgoHnSuSBHmn97cfy8gkJi1OeRp5qdoxhJPYcXXimUs&s=10"
       ],
       "cycles": {
         "main": {
-          "stream_count": 2,
+          "stream_count": 4,
           "timestamps": [
             {
               "date": 1796560859000,
               "videoId": "BVgkzNdE1GI",
-              "duration": 2227,
+              "duration": 2223,
               "startTime": 1796560859000,
               "endTime": 1796563087000
             },
             {
               "date": 1796579030000,
               "videoId": "cyXTEoTc2Z4",
-              "duration": 5111,
+              "duration": 5115,
               "startTime": 1796579030000,
               "endTime": 1796584141000
+            },
+            {
+              "date": 1796625512000,
+              "videoId": "Of7mphHB3P4",
+              "duration": 952,
+              "startTime": 1796625512000,
+              "endTime": 1796626464000
+            },
+            {
+              "date": 1796631023000,
+              "videoId": "6MArvy32rLQ",
+              "duration": 9342,
+              "startTime": 1796631023000,
+              "endTime": 1796640366000
             }
           ],
           "isMain": true,
@@ -9534,6 +9550,64 @@
           "youtubePlaylist": "PLBbDdWixoVV8",
           "displayName": "66 Days",
           "label": "Completed"
+        },
+        "new_game+2_-_66_days": {
+          "stream_count": 7,
+          "timestamps": [
+            {
+              "date": 1796059121000,
+              "videoId": "q91usdQLZzQ",
+              "duration": 2337,
+              "startTime": 1796059121000,
+              "endTime": 1796061465000
+            },
+            {
+              "date": 1796126448000,
+              "videoId": "m6i15jIh5j4",
+              "duration": 4664,
+              "startTime": 1796126448000,
+              "endTime": 1796131106000
+            },
+            {
+              "date": 1796187393000,
+              "videoId": "denSb70zj5k",
+              "duration": 4102,
+              "startTime": 1796187393000,
+              "endTime": 1796191498000
+            },
+            {
+              "date": 1796198936000,
+              "videoId": "ZTj20lGCcag",
+              "duration": 4720,
+              "startTime": 1796198936000,
+              "endTime": 1796203653000
+            },
+            {
+              "date": 1796222557000,
+              "videoId": "BJiS9c32jXY",
+              "duration": 3131,
+              "startTime": 1796222557000,
+              "endTime": 1796225695000
+            },
+            {
+              "date": 1796228033000,
+              "videoId": "KTvplS_-Yxc",
+              "duration": 6334,
+              "startTime": 1796228033000,
+              "endTime": 1796234368000
+            },
+            {
+              "date": 1796662490000,
+              "videoId": "OjX9VU6ZRmw",
+              "duration": 3107,
+              "startTime": 1796662490000,
+              "endTime": 1796665597000
+            }
+          ],
+          "isMain": false,
+          "youtubePlaylist": "PLMK9YPLWhmbA",
+          "displayName": "New Game+2 - 66 Days",
+          "label": "Ongoing"
         }
       },
       "details": {

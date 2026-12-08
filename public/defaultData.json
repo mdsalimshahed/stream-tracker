@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/8/2026, 12:16:16 AM",
+  "exportDate": "12/9/2026, 12:51:16 AM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -6380,9 +6380,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/da5b8d5347b66aa994119fc7052ca43896971da9/ss_da5b8d5347b66aa994119fc7052ca43896971da9.1920x1080.jpg?t=1787682679",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b64711208534731f57e0a4595241cdbb43a0cbc2/ss_b64711208534731f57e0a4595241cdbb43a0cbc2.1920x1080.jpg?t=1787682679",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/65dce9f0199332d1dc43aa5dd3684e1967d7a551/ss_65dce9f0199332d1dc43aa5dd3684e1967d7a551.1920x1080.jpg?t=1787682679",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/54b5c0b89a83fd2383b67861c148144461d5a87c/ss_54b5c0b89a83fd2383b67861c148144461d5a87c.1920x1080.jpg?t=1787682679",
-        "https://ingametor.com/wp-content/uploads/2026/07/crimson-desert-golden-star-boss-fight-guide.jpg",
-        "https://images.immediate.co.uk/production/volatile/sites/3/2026/03/crimson-desert-how-to-get-dragon-mount-blackstar-a9f694a.jpg?resize=1366,911"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/54b5c0b89a83fd2383b67861c148144461d5a87c/ss_54b5c0b89a83fd2383b67861c148144461d5a87c.1920x1080.jpg?t=1787682679"
       ],
       "cycles": {
         "main": {
@@ -9067,8 +9065,7 @@
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/90f17b4095bdd04874edb954e9cfa9b97f8aa0f0/ss_90f17b4095bdd04874edb954e9cfa9b97f8aa0f0.1920x1080.jpg?t=1793261976",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/51675168a60e5309793179a9f1cb044fb0e49206/ss_51675168a60e5309793179a9f1cb044fb0e49206.1920x1080.jpg?t=1793261976",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/c6399f479abbecfd9d691705adc7c262f8b5bb86/ss_c6399f479abbecfd9d691705adc7c262f8b5bb86.1920x1080.jpg?t=1793261976",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/20fa9dbc0f6bd0a7d9f95f2692ba6f8dcd1de73a/ss_20fa9dbc0f6bd0a7d9f95f2692ba6f8dcd1de73a.1920x1080.jpg?t=1793261976",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/0b53fc10d4118e932df3916b1c93fa04ad9f5806/ss_0b53fc10d4118e932df3916b1c93fa04ad9f5806.1920x1080.jpg?t=1793261976"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/20fa9dbc0f6bd0a7d9f95f2692ba6f8dcd1de73a/ss_20fa9dbc0f6bd0a7d9f95f2692ba6f8dcd1de73a.1920x1080.jpg?t=1793261976"
       ],
       "cycles": {
         "main": {
@@ -9619,6 +9616,80 @@
         "steamUrl": "https://store.steampowered.com/app/4115450/",
         "notOnSteam": false
       }
+    },
+    "5001840": {
+      "game_name": "Crimson Desert Enhanced: Charting the Unknown",
+      "release_year": "2026",
+      "cover_image": "https://media.rawg.io/media/screenshots/83c/83ca2a4e4e94eecad38064f34304af49.jpg",
+      "thumbnail_urls": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/57272b446751f2349f32d4bf5bc6d849ef5fb94b/ss_57272b446751f2349f32d4bf5bc6d849ef5fb94b.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/34309bb13b36eaaeebcd796114af68b4509cf1d7/ss_34309bb13b36eaaeebcd796114af68b4509cf1d7.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/1354138a43b2aafd8de246fea670434a80dbbf2f/ss_1354138a43b2aafd8de246fea670434a80dbbf2f.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/8d814a0bc63b81ac00318a1ab890e7983174685d/ss_8d814a0bc63b81ac00318a1ab890e7983174685d.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/c10bbc7e8ecb6a098df1f16eb0ea32b3a82e65c3/ss_c10bbc7e8ecb6a098df1f16eb0ea32b3a82e65c3.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/e83dbefd133ed67c64095bc30437d35d63e184eb/ss_e83dbefd133ed67c64095bc30437d35d63e184eb.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/d465923d5427b1530564d531cbddac79bc3e4821/ss_d465923d5427b1530564d531cbddac79bc3e4821.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/51751c0eab7599ccbdc24868301dcf0e8a7265ce/ss_51751c0eab7599ccbdc24868301dcf0e8a7265ce.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/3aa4e799f37b8a66df2aaa933d8d01df26b2915a/ss_3aa4e799f37b8a66df2aaa933d8d01df26b2915a.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/6751f9e48ce211d4080874cfcf88186d664c8e4c/ss_6751f9e48ce211d4080874cfcf88186d664c8e4c.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/92a93d68a4a59e5b97a1f1ce12ff623b3bbb1840/ss_92a93d68a4a59e5b97a1f1ce12ff623b3bbb1840.1920x1080.jpg?t=1793687452",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5001840/02f05c847d327db8f492c59e3d0e80fe703dd30a/ss_02f05c847d327db8f492c59e3d0e80fe703dd30a.1920x1080.jpg?t=1793687452"
+      ],
+      "cycles": {
+        "main": {
+          "stream_count": 5,
+          "timestamps": [
+            {
+              "date": 1796709802000,
+              "videoId": "okgoiS2MCtI",
+              "duration": 3737,
+              "startTime": 1796709802000,
+              "endTime": 1796713539000
+            },
+            {
+              "date": 1796719753000,
+              "videoId": "5c7Gk28dZao",
+              "duration": 6709,
+              "startTime": 1796719753000,
+              "endTime": 1796726462000
+            },
+            {
+              "date": 1796734488000,
+              "videoId": "OPP2z4QMpd0",
+              "duration": 4103,
+              "startTime": 1796734488000,
+              "endTime": 1796738591000
+            },
+            {
+              "date": 1796740175000,
+              "videoId": "ISfGNohi-hY",
+              "duration": 3162,
+              "startTime": 1796740175000,
+              "endTime": 1796743337000
+            },
+            {
+              "date": 1796746357000,
+              "videoId": "eD2Y3hcRGnU",
+              "duration": 9362,
+              "startTime": 1796746357000,
+              "endTime": 1796755720000
+            }
+          ],
+          "isMain": true,
+          "youtubePlaylist": "PLfvjmN9iTymo",
+          "displayName": "First Playthrough",
+          "label": "Ongoing"
+        }
+      },
+      "details": {
+        "developer": "Pearl Abyss",
+        "publisher": "Pearl Abyss",
+        "releaseDate": "29 Oct, 2026",
+        "genres": "Action, Adventure",
+        "tags": "Unknown",
+        "steamUrl": "https://store.steampowered.com/app/5001840/",
+        "notOnSteam": false
+      }
     }
   },
   "thumbnailConfig": {
@@ -9630,7 +9701,7 @@
     "titleYOffset": 10,
     "titleSpacing": 29,
     "strokeWidth": 16,
-    "splitTitle": false,
+    "splitTitle": true,
     "streamCountSize": 93,
     "cycleSize": 52,
     "bottomSpacing": 70,

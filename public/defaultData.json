@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/16/2026, 12:24:56 AM",
+  "exportDate": "12/18/2026, 12:54:00 AM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -324,11 +324,13 @@
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAjZJC9CU1n60bOgoHnSuSBHmn97cfy8gkJi1OeRp5qdoxhJPYcXXimUs&s=10",
         "https://parryeverything.com/wp-content/uploads/2022/02/bsbheader.png",
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3JXf5b0g0vUU2kcB1EYwK6zzIjHoLMDds4ZLYgKUwtCl5EcmKvurIN0Q&s=10",
-        "https://miro.medium.com/v2/1*BWR8cePEkfgF3zUFN_508w.png"
+        "https://miro.medium.com/v2/1*BWR8cePEkfgF3zUFN_508w.png",
+        "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcvQ5lhKzHblFJ8PKxC4vu7QocXBgZZX5430_8vgX7ZWTkXYuRYq5Pex4OaTIcSD3sbxE3gGQeVry29UcRdeHhf1xccIeZ3J55eeBT89fGVh-0eIzF-uC56nB_fIdkx9JIwtRJqF3UeIbybHrBOJsrsSVJPGP0eE1bZJgBCpAJlQFZKXrnY0NjDLFdaopR/s1920/Screenshot%202023-12-17%2017-21-41.png",
+        "https://static.wikia.nocookie.net/villains/images/a/ad/Darkbeast_Bloodborne.png/revision/latest?cb=20200104030517"
       ],
       "cycles": {
         "main": {
-          "stream_count": 9,
+          "stream_count": 14,
           "timestamps": [
             {
               "date": 1796560859000,
@@ -375,23 +377,58 @@
             {
               "date": 1797266347000,
               "videoId": "bomUoL1GfIU",
-              "duration": 6023,
+              "duration": 5913,
               "startTime": 1797266347000,
               "endTime": 1797272372000
             },
             {
               "date": 1797309763000,
               "videoId": "cWvIxcjeqHY",
-              "duration": 7839,
+              "duration": 6775,
               "startTime": 1797309763000,
               "endTime": 1797317603000
             },
             {
               "date": 1797354683000,
               "videoId": "kkmjRgT5reA",
-              "duration": 3529,
+              "duration": 3523,
               "startTime": 1797354683000,
               "endTime": 1797358212000
+            },
+            {
+              "date": 1797439342000,
+              "videoId": "6uFHKxb84lk",
+              "duration": 9405,
+              "startTime": 1797439342000,
+              "endTime": 1797448750000
+            },
+            {
+              "date": 1797496178000,
+              "videoId": "9Gw6jBwTPAk",
+              "duration": 8036,
+              "startTime": 1797496178000,
+              "endTime": 1797504215000
+            },
+            {
+              "date": 1797508380000,
+              "videoId": "k1eJD50rg80",
+              "duration": 4869,
+              "startTime": 1797508380000,
+              "endTime": 1797513249000
+            },
+            {
+              "date": 1797518588000,
+              "videoId": "dYBRJv0PZZ0",
+              "duration": 3052,
+              "startTime": 1797518588000,
+              "endTime": 1797521640000
+            },
+            {
+              "date": 1797525933000,
+              "videoId": "qzOj6JYPRnM",
+              "duration": 7436,
+              "startTime": 1797525933000,
+              "endTime": 1797533369000
             }
           ],
           "isMain": true,

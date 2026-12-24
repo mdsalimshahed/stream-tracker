@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/18/2026, 12:54:00 AM",
+  "exportDate": "12/24/2026, 7:25:15 PM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -326,11 +326,12 @@
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3JXf5b0g0vUU2kcB1EYwK6zzIjHoLMDds4ZLYgKUwtCl5EcmKvurIN0Q&s=10",
         "https://miro.medium.com/v2/1*BWR8cePEkfgF3zUFN_508w.png",
         "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcvQ5lhKzHblFJ8PKxC4vu7QocXBgZZX5430_8vgX7ZWTkXYuRYq5Pex4OaTIcSD3sbxE3gGQeVry29UcRdeHhf1xccIeZ3J55eeBT89fGVh-0eIzF-uC56nB_fIdkx9JIwtRJqF3UeIbybHrBOJsrsSVJPGP0eE1bZJgBCpAJlQFZKXrnY0NjDLFdaopR/s1920/Screenshot%202023-12-17%2017-21-41.png",
-        "https://static.wikia.nocookie.net/villains/images/a/ad/Darkbeast_Bloodborne.png/revision/latest?cb=20200104030517"
+        "https://static.wikia.nocookie.net/villains/images/a/ad/Darkbeast_Bloodborne.png/revision/latest?cb=20200104030517",
+        "https://i.redd.it/mf9a42ecs7nc1.jpeg"
       ],
       "cycles": {
         "main": {
-          "stream_count": 14,
+          "stream_count": 20,
           "timestamps": [
             {
               "date": 1796560859000,
@@ -405,30 +406,72 @@
             {
               "date": 1797496178000,
               "videoId": "9Gw6jBwTPAk",
-              "duration": 8036,
+              "duration": 8034,
               "startTime": 1797496178000,
               "endTime": 1797504215000
             },
             {
               "date": 1797508380000,
               "videoId": "k1eJD50rg80",
-              "duration": 4869,
+              "duration": 3933,
               "startTime": 1797508380000,
               "endTime": 1797513249000
             },
             {
               "date": 1797518588000,
               "videoId": "dYBRJv0PZZ0",
-              "duration": 3052,
+              "duration": 3050,
               "startTime": 1797518588000,
               "endTime": 1797521640000
             },
             {
               "date": 1797525933000,
               "videoId": "qzOj6JYPRnM",
-              "duration": 7436,
+              "duration": 7432,
               "startTime": 1797525933000,
               "endTime": 1797533369000
+            },
+            {
+              "date": 1797588227000,
+              "videoId": "5JxxOju6JFs",
+              "duration": 2636,
+              "startTime": 1797588227000,
+              "endTime": 1797590863000
+            },
+            {
+              "date": 1797659630000,
+              "videoId": "J0agFu5Zsxo",
+              "duration": 5125,
+              "startTime": 1797659630000,
+              "endTime": 1797664756000
+            },
+            {
+              "date": 1797691550000,
+              "videoId": "kp_nx97YYPs",
+              "duration": 2720,
+              "startTime": 1797691550000,
+              "endTime": 1797694267000
+            },
+            {
+              "date": 1797927685000,
+              "videoId": "EQd13oDbsgo",
+              "duration": 3410,
+              "startTime": 1797927685000,
+              "endTime": 1797931097000
+            },
+            {
+              "date": 1798006853000,
+              "videoId": "zvkZKmnfoZQ",
+              "duration": 3096,
+              "startTime": 1798006853000,
+              "endTime": 1798009955000
+            },
+            {
+              "date": 1798115652000,
+              "videoId": "odugNOByaJo",
+              "duration": 2526,
+              "startTime": 1798115652000,
+              "endTime": 1798118179000
             }
           ],
           "isMain": true,
@@ -8096,7 +8139,8 @@
         "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv-26K0c22bTkY8DlQb_ENt0Vg5OUwwMMaBBIVBRYp6UctGccJ0-7VQgo&s=10",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4003950/29f0b69ebbbfa4039a82caf2d6ab7b24ff55f3b7/ss_29f0b69ebbbfa4039a82caf2d6ab7b24ff55f3b7.1920x1080.jpg?t=1787112015",
         "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/02/20c3e4-1.JPG?&fit=crop&w=1600&h=900",
-        "https://www.digitallydownloaded.net/wp-content/uploads/2026/07/Nioh-3-Hell-Rising-DLC-08.jpg"
+        "https://www.digitallydownloaded.net/wp-content/uploads/2026/07/Nioh-3-Hell-Rising-DLC-08.jpg",
+        "https://static.gameinformer.com/sites/default/files/styles/content_header_l/public/2026/11/24/831d4613/nioh-3-bloody-insurrection-2.jpg.webp"
       ],
       "cycles": {
         "main": {
@@ -8564,6 +8608,57 @@
           "youtubePlaylist": "PLRSJc4u0DW2I",
           "displayName": "Hell Rising",
           "label": "Completed"
+        },
+        "bloody_insurrection": {
+          "stream_count": 6,
+          "timestamps": [
+            {
+              "date": 1797606497000,
+              "videoId": "jFzEB3dIVn0",
+              "duration": 1166,
+              "startTime": 1797606497000,
+              "endTime": 1797607666000
+            },
+            {
+              "date": 1797610424000,
+              "videoId": "N1Lvihmvqjw",
+              "duration": 6232,
+              "startTime": 1797610424000,
+              "endTime": 1797616661000
+            },
+            {
+              "date": 1797696796000,
+              "videoId": "qw1DiTPDDSE",
+              "duration": 3666,
+              "startTime": 1797696796000,
+              "endTime": 1797700465000
+            },
+            {
+              "date": 1797777068000,
+              "videoId": "NmovLJUosuU",
+              "duration": 3529,
+              "startTime": 1797777068000,
+              "endTime": 1797780596000
+            },
+            {
+              "date": 1797783167000,
+              "videoId": "_NkuOBQRd8Q",
+              "duration": 4732,
+              "startTime": 1797783167000,
+              "endTime": 1797787901000
+            },
+            {
+              "date": 1798101805000,
+              "videoId": "gI7tRu7Y-wo",
+              "duration": 6953,
+              "startTime": 1798101805000,
+              "endTime": 1798108758000
+            }
+          ],
+          "isMain": false,
+          "youtubePlaylist": "PLR-X-UpcR4g0",
+          "displayName": "Bloody Insurrection",
+          "label": "Ongoing"
         }
       },
       "details": {
@@ -9693,7 +9788,7 @@
           "isMain": false,
           "youtubePlaylist": "PLMK9YPLWhmbA",
           "displayName": "New Game+2 - 66 Days",
-          "label": "Ongoing"
+          "label": "Abandoned"
         }
       },
       "details": {
@@ -9726,7 +9821,7 @@
       ],
       "cycles": {
         "main": {
-          "stream_count": 9,
+          "stream_count": 10,
           "timestamps": [
             {
               "date": 1796709802000,
@@ -9785,7 +9880,18 @@
               "endTime": 1796842233000
             },
             {
-              "date": 1796914328163
+              "date": 1796911507000,
+              "videoId": "YdHWKXN-9Ns",
+              "duration": 2795,
+              "startTime": 1796911507000,
+              "endTime": 1796914301000
+            },
+            {
+              "date": 1798041410000,
+              "videoId": "Jjv6DdZARuo",
+              "duration": 8563,
+              "startTime": 1798041410000,
+              "endTime": 1798049973000
             }
           ],
           "isMain": true,
@@ -9807,14 +9913,14 @@
   },
   "thumbnailConfig": {
     "customFont": "Book Antiqua",
-    "bgZoom": 110,
-    "titleSize": 93,
+    "bgZoom": 100,
+    "titleSize": 91,
     "subtitleSize": 50,
     "titleAlign": "center",
     "titleYOffset": 10,
     "titleSpacing": 29,
     "strokeWidth": 16,
-    "splitTitle": false,
+    "splitTitle": true,
     "streamCountSize": 93,
     "cycleSize": 52,
     "bottomSpacing": 70,

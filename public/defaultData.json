@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "exportDate": "12/24/2026, 7:25:15 PM",
+  "exportDate": "12/28/2026, 12:42:24 AM",
   "type": "full_backup",
   "streamData": {
     "335300": {
@@ -331,7 +331,7 @@
       ],
       "cycles": {
         "main": {
-          "stream_count": 20,
+          "stream_count": 27,
           "timestamps": [
             {
               "date": 1796560859000,
@@ -472,6 +472,55 @@
               "duration": 2526,
               "startTime": 1798115652000,
               "endTime": 1798118179000
+            },
+            {
+              "date": 1798129886000,
+              "videoId": "0u3kPoidWJU",
+              "duration": 9013,
+              "startTime": 1798129886000,
+              "endTime": 1798138902000
+            },
+            {
+              "date": 1798173894000,
+              "videoId": "-5-HbyIeybM",
+              "duration": 4487,
+              "startTime": 1798173894000,
+              "endTime": 1798178385000
+            },
+            {
+              "date": 1798189272000,
+              "videoId": "Bw99CFm73Vk",
+              "duration": 3745,
+              "startTime": 1798189272000,
+              "endTime": 1798193021000
+            },
+            {
+              "date": 1798218291000,
+              "videoId": "xuY0ifYGNjI",
+              "duration": 3625,
+              "startTime": 1798218291000,
+              "endTime": 1798221917000
+            },
+            {
+              "date": 1798374948000,
+              "videoId": "EnhkOJUCF6E",
+              "duration": 2696,
+              "startTime": 1798374948000,
+              "endTime": 1798377644000
+            },
+            {
+              "date": 1798379634000,
+              "videoId": "ElqiYdk3nbI",
+              "duration": 5933,
+              "startTime": 1798379634000,
+              "endTime": 1798385568000
+            },
+            {
+              "date": 1798390507000,
+              "videoId": "DDqUv9EIyKI",
+              "duration": 6295,
+              "startTime": 1798390507000,
+              "endTime": 1798396802000
             }
           ],
           "isMain": true,
@@ -9920,7 +9969,7 @@
     "titleYOffset": 10,
     "titleSpacing": 29,
     "strokeWidth": 16,
-    "splitTitle": true,
+    "splitTitle": false,
     "streamCountSize": 93,
     "cycleSize": 52,
     "bottomSpacing": 70,
